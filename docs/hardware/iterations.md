@@ -12,7 +12,7 @@ Naming (reconstructed; TODO: confirm labels): V1 = first print, V2 = fixes of 20
 **Open:** TODO: quantify remaining play and trigger force.
 
 ## V3 – 2026-11-09 → (in progress)
-**Changed:** handle split into two parts (ADR-005); Franka Hand CAD model created; camera–TCP–sensor distances computed; camera placement under consideration.
+**Changed:** handle split into two parts (ADR-005); Franka Hand CAD model created; camera–TCP–sensor distances computed; camera placement under consideration. 2026-11-25: Franka Hand fingers (matching gripper fingers) design finished; camera position chosen (ADR-008), mounts in design.
 **Learned:** TODO
 **Open:** TODO: print date, camera mount concept.
 
